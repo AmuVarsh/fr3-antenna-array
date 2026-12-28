@@ -1,0 +1,10 @@
+Patch synthesis (two-slot/transmission-line model)
+Substrate: RT/duroid 5880, er=2.20, h=1.575 mm
+Design frequency fc = 7.50 GHz
+
+W        = 15.8004 mm
+L        = 12.4875 mm
+dL       = 0.8138 mm
+Le       = 14.1152 mm
+eps_eff  = 2.0049
+fr_check = 7.5000 GHz
